@@ -94,7 +94,8 @@ h2{font-size:clamp(30px,5vw,44px);color:var(--g2)}
 .of{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:10px;position:relative}
 .of.hot{border-color:var(--o)}
 .of.sp{border-color:var(--o);background:var(--osoft)}
-.old{font-size:18px;color:var(--mut);text-decoration:line-through;font-family:var(--disp);margin-inline-start:6px}
+.old{font-size:20px;color:var(--mut);text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:#c0392b;font-family:var(--disp);margin-inline-start:6px}
+.was{font-size:15px;font-weight:700;color:var(--mut)}.was s{text-decoration-color:#c0392b;text-decoration-thickness:2px}.was b{background:#fdebd9;color:var(--o2);border-radius:99px;padding:1px 10px;margin-inline-start:4px}
 .ends{font-size:14px;font-weight:700;color:var(--o2)}
 .of .tag{position:absolute;top:-13px;right:18px;background:var(--o);color:#fff;font-size:13px;font-weight:800;padding:2px 12px;border-radius:99px}
 .of h3{font-size:24px}
@@ -408,7 +409,7 @@ function draw(){
     <div class="row"><div class="price">${fmt(o.price)} <small>جنيه</small>${o.oldPrice?`<span class="old">${fmt(o.oldPrice)}</span>`:''}</div><span id="c-s:${esc(o.id)}">${ctl('s:'+o.id)}</span></div></article>`}).join('')}
   $('#offerList').innerHTML=D.offers.map(o=>`<article class="of${o.tag&&!o.state?' hot':''}${o.state?' so':''}">${o.tag&&!o.state?`<span class="tag">${esc(o.tag)}</span>`:''}
     <h3>${esc(o.name)}</h3><ul>${(o.items||[]).map(i=>`<li>${esc(i)}</li>`).join('')}</ul>
-    <div class="row"><div class="price">${fmt(o.price)} <small>جنيه</small></div><span id="c-o:${esc(o.id)}">${ctl('o:'+o.id)}</span></div></article>`).join('');
+    ${o.oldPrice?`<div class="was">بدل <s>${fmt(o.oldPrice)} جنيه</s> <b>وفّر ${fmt(o.oldPrice-o.price)}</b></div>`:''}<div class="row"><div class="price">${fmt(o.price)} <small>جنيه</small></div><span id="c-o:${esc(o.id)}">${ctl('o:'+o.id)}</span></div></article>`).join('');
   const row=p=>`<div class="it${p.state?' so':''}"><div><b>${esc(p.name)}</b> <span class="s">${esc(p.sub)}</span>${p.deal?'<span class="dealb">🔥 عرض لحد ما يخلص</span>':''}</div>
     <div class="p">${fmt(p.price)}${p.was?`<s>${fmt(p.was)}</s>`:''}<small>${esc(p.unit)}</small></div><div class="qtyc" id="c-p:${esc(p.id)}">${ctl('p:'+p.id)}</div></div>`;
   const GDEF={'':['خضار ومحشي','تجهيزات ع الفرازة','🥬 '],meat:['لحوم مجمدة','توريد أسواق الدالي للمجمدات','🥩 ']};
