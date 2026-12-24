@@ -1,6 +1,6 @@
 // ===============================================
-//  بيانات موقع ع الفرازة — عدّل هنا الأسعار والعروض
-//  بعد أي تعديل غيّر "updated" لتاريخ النهارده
+//  نسخة احتياطية بس: الموقع بيستخدمها لو النت وقع عند الزبون.
+//  التعديل الحقيقي كله من الدفتر: الرئيسية ← أدوات ← 🌐 تحكم في الموقع
 // ===============================================
 window.FARAZA = {
   whatsapp: "201500788059",          // رقم الواتساب بالصيغة الدولية من غير +
@@ -17,7 +17,7 @@ window.FARAZA = {
     { place: "دمياط الجديدة", price: 60 },
     { place: "رأس البر", price: 60 }
   ],
-  updated: "2026-11-22",
+  updated: "2026-12-18",
 
   // صور العروض اللي بتتقلب فوق في أول الموقع
   heroPosters: ["offer.jpg", "img/offer4.jpg"],
@@ -30,28 +30,35 @@ window.FARAZA = {
 
   // العروض: name = اسم العرض، items = محتواه، price = السعر، tag = كلمة صغيرة فوق الكارت (اختياري)
   offers: [
-    { id: "o5", name: "العرض المميز", items: ["2 كيلو كرنب", "1 كيلو ورق عنب", "نص كيلو طماطم معصورة"], price: 300, tag: "الأكثر طلبًا" },
-    { id: "o1", name: "عرض الكرنب", items: ["4 كيلو كرنب مسلوق ومتقطع"], price: 300 },
-    { id: "o2", name: "عرض ورق العنب", items: ["2 كيلو ورق عنب"], price: 300 },
-    { id: "o3", name: "عرض المحشي", items: ["2 كيلو كرنب", "1 كيلو طماطم معصورة"], price: 200 },
-    { id: "o4", name: "عرض التشكيلة", items: ["1 كيلو كرنب", "نص كيلو ورق عنب", "1 كيلو طماطم معصورة"], price: 200 }
+    {"id": "O705JjBx6ASitLVIlJ3T", "name": "عرض العيلة للكرنب", "price": 300, "oldPrice": 360, "tag": "", "items": ["4 كيلو كرنب"]},
+    {"id": "o3", "name": "عرض المحشي", "price": 200, "oldPrice": 230, "tag": "", "items": ["2 كيلو كرنب", "1 كيلو طماطم معصورة"]},
+    {"id": "oUYcf38bamyYvrRPgPga", "name": "عرض القلقاس", "price": 130, "oldPrice": 150, "tag": "عرض تصفية", "items": ["3 علب قلقاس متقطع (حوالي 1.3 كيلو)"]},
+    {"id": "cwpN5fPM9T55W32HBCYG", "name": "عرض الطماطم 5 كيلو", "price": 220, "oldPrice": 250, "tag": "عرض تصفية", "items": ["10 علب طماطم معصورة (5 كيلو)"]},
+    {"id": "VDf3Kit2ixWPsrJ2s873", "name": "عرض الهريسة الخضرا", "price": 75, "oldPrice": 80, "tag": "عرض تصفية", "items": ["علبتين هريسة خضرا"]},
+    {"id": "ELDfTQPMio4JAb9KYeko", "name": "عرض الهريسة الحمرا", "price": 75, "oldPrice": 80, "tag": "عرض تصفية", "items": ["علبتين هريسة حمرا"]},
+    {"id": "wrWJJUlq09ntUGyv1z8U", "name": "عرض الهريسة مكس", "price": 75, "oldPrice": 80, "tag": "عرض تصفية", "items": ["علبة هريسة خضرا + علبة حمرا"]},
+    {"id": "uNvoFg0kU0Klg9xE7P0i", "name": "عرض السلق", "price": 120, "oldPrice": 140, "tag": "عرض تصفية", "items": ["2 برطمان سلق"]},
+    {"id": "STYVzeDbRHnZ7lqEp8Tj", "name": "عرض البنجر", "price": 40, "oldPrice": 50, "tag": "عرض تصفية", "items": ["علبتين بنجر مبشور"]}
   ],
 
   // المنيو: unit = الوحدة اللي السعر عليها، photo = صورة المنتج على الطبيعة (اختياري، جوه فولدر img)، photo = صورة المنتج على الطبيعة (اختياري، جوه فولدر img)
   products: [
-    { id: "cabbage",  name: "كرنب",           sub: "مسلوق ومتقطع", unit: "كيلو",            price: 90 , photo: "img/cabbage.jpg" , photo: "img/cabbage.jpg" },
-    { id: "tomato",   name: "طماطم",          sub: "معصورة",        unit: "كيلو",            price: 50 },
-    { id: "grape",    name: "ورق عنب",        sub: "",              unit: "500 جرام",        price: 80 , photo: "img/grape.jpg" , photo: "img/grape.jpg" },
-    { id: "spinach",  name: "سبانخ",          sub: "متقطعة",        unit: "500 جرام",        price: 40 },
-    { id: "molokhia", name: "ملوخية",         sub: "متخرطة",        unit: "500 جرام",        price: 70 , photo: "img/molokhia.jpg" , photo: "img/molokhia.jpg" },
-    { id: "okra",     name: "بامية",          sub: "متقمعة",        unit: "500 جرام",        price: 50 , photo: "img/okra.jpg" , photo: "img/okra.jpg" },
-    { id: "taro",     name: "قلقاس",          sub: "متقطع",         unit: "450 جرام",        price: 50 , photo: "img/taro.jpg" , photo: "img/taro.jpg" },
-    { id: "beans",    name: "فاصوليا",        sub: "متقطعة",        unit: "450 جرام",        price: 45 , photo: "img/beans.jpg" , photo: "img/beans.jpg" },
-    { id: "harissaG", name: "هريسة خضراء",    sub: "",              unit: "500 جرام",        price: 40 , photo: "img/harissaG.jpg" , photo: "img/harissaG.jpg" },
-    { id: "harissaR", name: "هريسة حمراء",    sub: "",              unit: "500 جرام",        price: 40 , photo: "img/harissaR.jpg" , photo: "img/harissaR.jpg" },
-    { id: "chard",    name: "سلق",            sub: "في برطمان زجاج", unit: "250 جرام",       price: 70 , photo: "img/chard.jpg" },
-    { id: "carrot",   name: "جزر",            sub: "مبشور",         unit: "400 جرام",        price: 30 , photo: "img/carrot.jpg" , photo: "img/carrot.jpg" },
-    { id: "beet",     name: "بنجر",           sub: "مبشور",         unit: "400 جرام",        price: 25 , photo: "img/beet.jpg" , photo: "img/beet.jpg" }
+    {"id": "cabbage", "name": "كرنب", "sub": "مسلوق ومتقطع", "unit": "كيلو", "price": 90, "cat": "", "photo": "img/cabbage.jpg"},
+    {"id": "tomato", "name": "طماطم معصورة", "sub": "", "unit": "نص كيلو", "price": 25, "cat": "", "photo": ""},
+    {"id": "grape", "name": "ورق عنب", "sub": "جاهز", "unit": "500 جرام", "price": 80, "cat": "", "photo": "img/grape.jpg"},
+    {"id": "spinach", "name": "سبانخ", "sub": "متقطعة", "unit": "500 جرام", "price": 40, "cat": "", "photo": ""},
+    {"id": "harissaG", "name": "هريسة خضراء", "sub": "", "unit": "500 جرام", "price": 40, "cat": "", "photo": "img/harissaG.jpg"},
+    {"id": "harissaR", "name": "هريسة حمراء", "sub": "", "unit": "500 جرام", "price": 40, "cat": "", "photo": "img/harissaR.jpg"},
+    {"id": "chard", "name": "سلق", "sub": "برطمان زجاج", "unit": "250 جرام", "price": 70, "cat": "", "photo": "img/chard.jpg"},
+    {"id": "taro", "name": "قلقاس", "sub": "متقطع", "unit": "450 جرام", "price": 50, "cat": "", "photo": "img/taro.jpg"},
+    {"id": "beans", "name": "فاصوليا", "sub": "متقطعة", "unit": "450 جرام", "price": 45, "cat": "", "photo": "img/beans.jpg"},
+    {"id": "beet", "name": "بنجر", "sub": "مبشور", "unit": "400 جرام", "price": 25, "cat": "", "photo": "img/beet.jpg"},
+    {"id": "m_mince", "name": "لحمة مفرومة", "sub": "برازيلي مستورد · ممكن يتقسم طبقين ربع", "unit": "500 جرام", "price": 195, "cat": "meat", "photo": "img/m_mince.jpg"},
+    {"id": "m_mince~1", "name": "لحمة مفرومة", "sub": "برازيلي مستورد", "unit": "ربع كيلو", "price": 100, "cat": "meat", "photo": "img/m_mince.jpg"},
+    {"id": "m_kofta", "name": "كفتة", "sub": "برازيلي · جاهزة للشوي", "unit": "500 جرام", "price": 140, "cat": "meat", "photo": "img/m_kofta.jpg"},
+    {"id": "m_burger", "name": "برجر", "sub": "برازيلي · جاهز للشوي", "unit": "500 جرام", "price": 140, "cat": "meat", "photo": "img/m_burger.jpg"},
+    {"id": "m_sausage", "name": "سجق شرقي", "sub": "برازيلي · متبّل", "unit": "500 جرام", "price": 145, "cat": "meat", "photo": "img/m_sausage.jpg"},
+    {"id": "m_liver", "name": "كبدة", "sub": "أمريكي مستورد", "unit": "500 جرام", "price": 145, "cat": "meat", "photo": "img/m_liver.jpg"}
   ],
 
   // كلام العملاء (من رسايل واتساب، من غير أسماء). tag = الكلمة اللي بتظهر فوق الرسالة
